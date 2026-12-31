@@ -151,7 +151,7 @@ const metrics = [
       </div>
     </section>
 
-    <section class="context panel">
+    <section id="science" class="context panel">
       <div class="wrap context-inner">
         <span class="eyebrow">04 / SCIENTIFIC MOTIVATION</span>
         <h2>Objective:<br /><em>Identification of optimal LTE transition lines</em><br />and characterization of multiple voxels in spectral cubes</h2>
@@ -427,8 +427,9 @@ const metrics = [
     .app-sidebar { flex-direction:row; flex-wrap:wrap; border-right:0; border-bottom:1px solid var(--line); }
   }
   @media(max-width:800px) {
-    nav { display:none; }
-    .topline { padding-inline:16px; }
+    .topline { height:auto; flex-wrap:wrap; gap:8px; padding:14px 16px 8px; }
+    nav { order:1; width:100%; justify-content:space-between; gap:0; }
+    nav a { padding:8px 4px; white-space:nowrap; }
     .hero-banner { min-height:auto; padding-block:120px 60px; }
     .hero-content { padding-top:0; }
     .logo-row { gap:12px; margin-bottom:10px; }
