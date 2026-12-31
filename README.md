@@ -50,6 +50,15 @@ Your site will be available at:
 
 The workflow deploys automatically whenever you push changes to `main`.
 
+## Results viewer (`/viewer/`)
+
+**RESULTS VIEWER** in the navigation opens the Dashboard of a campaign: enter the public share link of
+its results and the viewer key. The page reads the data from the share when asked and decrypts it in the
+browser; no result, link or key is stored in this repository.
+
+`public/viewer/` is a generated build. Its source is in the M³FIT web app (`frontend/src/viewer`,
+`npm run build:viewer`), so change it there and copy the new build here.
+
 ## Notes
 
 - The Astro configuration reads the repository owner and name from GitHub Actions, so you do not need to edit the deployment URL manually.
